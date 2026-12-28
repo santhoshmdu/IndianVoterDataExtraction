@@ -2,8 +2,6 @@
 
 <div align="center">
 
-![Accuracy](https://img.shields.io/badge/Accuracy-99%25-00ff00?style=for-the-badge&labelColor=000000)
-![Speed](https://img.shields.io/badge/Speed-1500+_RPM-ff00ff?style=for-the-badge&labelColor=000000)
 ![Status](https://img.shields.io/badge/Status-Production_Ready-00d9ff?style=for-the-badge&labelColor=000000)
 
 **🔗 [Live Demo](https://voter.aramanalytics.com/) • Advanced OCR + AI for Electoral Roll Processing**
@@ -39,14 +37,12 @@ Show Image
 
 ## 🎯 Overview
 
-Production-ready **AI-powered OCR system** that extracts structured voter data from electoral rolls with **99% accuracy** and processes at **1500+ requests per minute**.
+Production-ready **AI-powered OCR system** that extracts structured voter data from electoral rolls. Across about 11 lakh (1.1 million) extracted records, a manual check found about 96% correct.
 
 ### ✨ Key Features
 
 ```
 ┌────────────────────────────────────────────────┐
-│  🎯 99% Extraction Accuracy                    │
-│  ⚡ 1500+ RPM Processing Speed                 │
 │  🤖 Gemini AI Integration                      │
 │  🔄 AsyncIO Producer-Consumer Architecture     │
 │  📊 Excel/CSV Export                           │
@@ -233,7 +229,6 @@ GET /api/export/<job_id>?format=csv
 
 - Producer-Consumer pattern for parallel processing
 - Non-blocking I/O operations
-- Handles 1500+ RPM throughput
 
 </details>
 
@@ -252,7 +247,6 @@ GET /api/export/<job_id>?format=csv
 
 - Strict JSON schema validation
 - Structured field extraction
-- 99% accuracy on formatted data
 - Automatic retry on failures
 
 </details>
@@ -260,7 +254,7 @@ GET /api/export/<job_id>?format=csv
 <details>
 <summary><b>🔐 Rate Limiting</b></summary>
 
-- Custom limiter handling 1500+ RPM
+- Custom rate limiter, set for up to 1,500 requests a minute by default
 - Prevents API throttling
 - Queue management
 - Automatic retry logic
@@ -347,8 +341,8 @@ pip install opencv-python
 
 | Metric | Value |
 |--------|-------|
-| **Accuracy** | 99.0% |
-| **Processing Speed** | 1500+ RPM |
+| **Records Extracted** | About 11 lakh (1.1 million) |
+| **Records Correct** | About 96%, counted by hand |
 | **Average Response Time** | <2s per page |
 | **Supported Formats** | PDF, JPG, PNG |
 | **Concurrent Requests** | 50+ |
