@@ -205,12 +205,6 @@ def login():
         user = cur.fetchone()
         cur.close()
         db.close()
-        # Debug block
-        print("DB user:", user)
-        if user:
-            print("Password Hash:", user[2])
-            print("Password Entered:", pw)
-            print("Check:", check_password_hash(user[2], pw))
         if user and check_password_hash(user[2], pw):
             login_user(User(str(user[0]), user[1], is_admin=bool(user[3])))
             return redirect(url_for('index'))

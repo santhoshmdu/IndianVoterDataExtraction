@@ -33,6 +33,6 @@ uploads/*
 output/*
 !output/.gitkeep
 
-# Note: .env is NOT ignored (user wants to push it)
-# But be careful - this contains sensitive keys!
+# Local settings, not tracked
+.env
 
